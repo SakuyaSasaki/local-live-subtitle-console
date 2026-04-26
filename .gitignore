@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# macOS
+.DS_Store
+
+# Runtime logs and private data
+logs/
+recordings/
+*.wav
+*.mp3
+*.m4a
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.bak.*
+patch_*.py
+
+# IDE
+.vscode/
+.idea/
+
+# Model files
+models/
+*.bin
+*.gguf
+*.onnx
+*.ct2

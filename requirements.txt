@@ -1,0 +1,7 @@
+gradio==4.44.1
+huggingface_hub==0.25.2
+sounddevice
+numpy
+requests
+faster-whisper
+rich
